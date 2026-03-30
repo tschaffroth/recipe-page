@@ -1,0 +1,60 @@
+/* =========================================================
+   1. SELF-HOSTED FONTS
+   ========================================================= */
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* =========================================================
+   2. CSS VARIABLES (DESIGN TOKENS)
+   ========================================================= */
+
+:root {
+  /* Fonts */
+  --FF: "Inter", sans-serif;
+
+  /* Colors */
+  --COLOR-BG: #141414;
+  --COLOR-FONT: #ffffff;
+}
+
+/* =========================================================
+   3. CSS RESET
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style-type: none;
+}
+
+/* =========================================================
+   4. GENERAL STYLES
+   ========================================================= */
+
+body {
+  font-family: var(--ff-base);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* =========================================================
+   5. COMPONENT STYLES
+   ========================================================= */
